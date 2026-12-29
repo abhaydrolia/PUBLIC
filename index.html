@@ -64,12 +64,13 @@ li{border-top:4px solid var(--deep);padding-top:16px}
 #insurers{background:var(--lilac)}#insurers h3{margin-top:32px}#insurers p{margin-top:6px}
 .names{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
 .names li{border:0;background:#fff;border-radius:8px;padding:14px 10px;min-height:56px;display:grid;place-items:center;text-align:center;font-weight:600;line-height:1.25}
+.vid{display:grid;grid-template-columns:320px 1fr;gap:56px;align-items:center}.vid>div{display:grid;gap:18px}.vid video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:12px;background:var(--deep)}
 #contact{background:var(--deep);color:#fff}
 .con{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
 .con>div{display:grid;gap:18px}
 .big{font:700 clamp(32px,5vw,46px)/1.1 "Baloo 2",sans-serif;text-decoration:none}
 .mail{font-size:19px;overflow-wrap:anywhere}
-@media(max-width:700px){.two,ol,.reg,.con{grid-template-columns:1fr}}
+@media(max-width:700px){.two,ol,.reg,.con,.vid{grid-template-columns:1fr}.vid{gap:28px}.vid video{max-width:320px}}
 footer{padding:32px 0;font-size:15px}footer .in{display:grid;gap:10px}footer p{max-width:90ch}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -115,10 +116,14 @@ footer{padding:32px 0;font-size:15px}footer .in{display:grid;gap:10px}footer p{m
 </div>
 <a class="cert" href="/certificate-insurancedekho.png"><img src="/certificate-insurancedekho.png" width="120" height="160" loading="lazy" alt=""><span><b>InsuranceDekho certificate</b><br>Point of Sales Person certificate issued to Rita Drolia by D2C Insurance Broking Private Limited. Tap to view.</span></a></div></section>
 <section id="insurers"><div class="in"><h2>Insurance companies</h2>
-<h3>Life insurance</h3><p>HDFC Life, ICICI Prudential Life and Axis Max Life are available through Rita on Wealthy.</p>
+<h3>Life insurance</h3><p><b>Term plan specialist</b></p><p>HDFC Life, ICICI Prudential Life and Axis Max Life are available through Rita on Wealthy.</p>
 <ul class="names"><li>Axis Max Life</li><li>Bajaj Life</li><li>HDFC Life</li><li>ICICI Prudential Life</li></ul>
 <h3>Health and general insurance</h3><p>Available through Rita on InsuranceDekho.</p>
 <ul class="names"><li>ACKO</li><li>Aditya Birla Health</li><li>Bajaj General</li><li>Care Health</li><li>Cholamandalam MS</li><li>Digit</li><li>Generali Central</li><li>HDFC ERGO</li><li>ICICI Lombard</li><li>IFFCO Tokio</li><li>IndusInd General</li><li>Liberty General</li><li>Magma</li><li>ManipalCigna</li><li>National Insurance</li><li>New India Assurance</li><li>Niva Bupa</li><li>Oriental Insurance</li><li>Royal Sundaram</li><li>SBI General</li><li>Shriram General</li><li>Star Health</li><li>Tata AIG</li><li>United India</li><li>Universal Sompo</li><li>Zuno</li><li>Zurich Kotak</li></ul></div></section>
+<section id="video"><div class="in vid">
+<video controls playsinline preload="none" poster="/insurance-video.jpg" width="1080" height="1920" aria-label="Protect N Earn insurance video, 22 seconds, with music"><source src="/insurance-video.mp4" type="video/mp4"></video>
+<div><h2>Insurance in 22 seconds</h2><p>A quick look at term life, health, motor and home insurance. Ask Rita which cover fits your family.</p><div class="acts"><a class="btn solid" href="https://wa.me/917004503064">WhatsApp Rita</a></div></div>
+</div></section>
 <section id="contact"><div class="in con">
 <div><h2>Speak to Rita</h2><p>Ask a question or fix a time to talk. Never share an OTP, PIN or password with anyone, including us.</p></div>
 <div><a class="big" href="tel:+917004503064">70045 03064</a><a class="mail" href="mailto:care@protectnearn.in">care@protectnearn.in</a>
