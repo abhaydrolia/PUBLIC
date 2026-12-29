@@ -6,7 +6,8 @@
 <title>Protect N Earn | Rita Drolia, Mutual Fund Distributor</title>
 <meta name="description" content="Protect N Earn: Rita Drolia, AMFI-registered Mutual Fund Distributor (ARN-290240). Mutual funds, insurance, fixed deposits and bonds.">
 <link rel="canonical" href="https://protectnearn.in/">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#2b0a63">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://protectnearn.in/">
@@ -42,7 +43,8 @@ section{padding:64px 0}
 @keyframes run{to{stroke-dashoffset:-1}}
 .top{background:var(--deep);color:#fff}
 .bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 24px;padding-top:14px}
-.brand{font:700 25px "Baloo 2",sans-serif;text-decoration:none}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}.brand img{display:block}
+@media(max-width:420px){.brand img{width:52px;height:52px}.brand .nm{width:202px;height:26px}}
 nav{display:flex;gap:20px}nav a{text-decoration:none;display:flex;align-items:center;min-height:44px}nav a:hover{text-decoration:underline}
 .hero{display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:24px}
 .hero>div{align-self:center;padding:36px 0;display:grid;gap:20px}
@@ -73,7 +75,7 @@ footer{padding:32px 0;font-size:15px}footer .in{display:grid;gap:10px}footer p{m
 </head>
 <body>
 <header class="top"><div class="in">
-<div class="bar"><a class="brand" href="#top" id="top">Protect N Earn</a>
+<div class="bar"><a class="brand" href="#top" id="top" aria-label="Protect N Earn"><img src="/logo-mark.png" width="64" height="64" alt=""><img class="nm" src="/logo-name.png" width="233" height="30" alt=""></a>
 <nav><a href="#products">Products</a><a href="#start">How it works</a><a href="#contact">Contact</a></nav></div>
 <div class="hero"><div>
 <h1>Protect your family. Grow your savings.</h1>
