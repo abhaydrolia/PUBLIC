@@ -44,7 +44,7 @@ section{padding:64px 0}
 .top{background:var(--deep);color:#fff}
 .bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 24px;padding-top:14px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none}.brand img{display:block}
-@media(max-width:420px){.brand img{width:52px;height:52px}.brand .nm{width:202px;height:26px}}
+@media(max-width:420px){.brand img{width:52px;height:52px}.brand .nm{width:200px;height:31px}}
 nav{display:flex;gap:20px}nav a{text-decoration:none;display:flex;align-items:center;min-height:44px}nav a:hover{text-decoration:underline}
 .hero{display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:24px}
 .hero>div{align-self:center;padding:36px 0;display:grid;gap:20px}
@@ -60,6 +60,7 @@ ol{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:
 li{border-top:4px solid var(--deep);padding-top:16px}
 .reg{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:28px}
 .reg>div{border-top:4px solid var(--gold);padding-top:16px}.reg b{font-size:19px;overflow-wrap:anywhere}
+.cert{display:flex;align-items:center;gap:20px;margin-top:36px;max-width:560px;text-decoration:none}.cert img{border:1px solid #cbbdea;border-radius:6px;flex:none}.cert:hover b{text-decoration:underline}
 #insurers{background:var(--lilac)}#insurers h3{margin-top:32px}#insurers p{margin-top:6px}
 .names{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
 .names li{border:0;background:#fff;border-radius:8px;padding:14px 10px;min-height:56px;display:grid;place-items:center;text-align:center;font-weight:600;line-height:1.25}
@@ -75,7 +76,7 @@ footer{padding:32px 0;font-size:15px}footer .in{display:grid;gap:10px}footer p{m
 </head>
 <body>
 <header class="top"><div class="in">
-<div class="bar"><a class="brand" href="#top" id="top" aria-label="Protect N Earn"><img src="/logo-mark.png" width="64" height="64" alt=""><img class="nm" src="/logo-name.png" width="233" height="30" alt=""></a>
+<div class="bar"><a class="brand" href="#top" id="top" aria-label="Protect N Earn"><img src="/logo-mark.svg" width="64" height="64" alt=""><img class="nm" src="/logo-name.svg" width="232" height="36" alt=""></a>
 <nav><a href="#products">Products</a><a href="#start">How it works</a><a href="#contact">Contact</a></nav></div>
 <div class="hero"><div>
 <h1>Protect your family. Grow your savings.</h1>
@@ -111,7 +112,8 @@ footer{padding:32px 0;font-size:15px}footer .in{display:grid;gap:10px}footer p{m
 <div><h3>Life insurance</h3><p>Bajaj Life Insurance</p></div>
 <div><h3>Health insurance</h3><p>Care Health Insurance</p><b>IRDAI License No. 20846292</b></div>
 <div><h3>Health and general insurance</h3><p>Point of Sales Person (POSP) with InsuranceDekho</p><b>Code GID122190</b></div>
-</div></div></section>
+</div>
+<a class="cert" href="/certificate-insurancedekho.png"><img src="/certificate-insurancedekho.png" width="120" height="160" loading="lazy" alt=""><span><b>InsuranceDekho certificate</b><br>Point of Sales Person certificate issued to Rita Drolia by D2C Insurance Broking Private Limited. Tap to view.</span></a></div></section>
 <section id="insurers"><div class="in"><h2>Insurance companies</h2>
 <h3>Life insurance</h3><p>HDFC Life, ICICI Prudential Life and Axis Max Life are available through Rita on Wealthy.</p>
 <ul class="names"><li>Axis Max Life</li><li>Bajaj Life</li><li>HDFC Life</li><li>ICICI Prudential Life</li></ul>
